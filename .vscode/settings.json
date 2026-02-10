@@ -1,0 +1,10 @@
+{
+    // idk what half of these do
+    "workbench.colorTheme": "One Dark Pro",
+    "editor.fontSize": 14,
+    "editor.tabSize": 4,
+    "files.autoSave": "onFocusChange",
+    "editor.wordWrap": "on",
+    "editor.minimap.enabled": false,
+    "editor.formatOnSave": true
+}
