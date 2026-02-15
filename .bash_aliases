@@ -1,0 +1,5 @@
+alias gs='git status'
+alias gc='git commit -m'
+alias gp='git push'
+alias py='python3'
+alias c='clear'
