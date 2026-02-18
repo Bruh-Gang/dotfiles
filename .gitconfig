@@ -1,0 +1,7 @@
+[user]
+	name = Vijith
+	email = vijith@example.com
+[core]
+	editor = code --wait
+[init]
+	defaultBranch = main
